@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-07-13 13:43+0900\n"
+"POT-Creation-Date: 2026-12-05 20:55+0000\n"
 "PO-Revision-Date: 2024-07-21 11:16+0000\n"
 "Last-Translator: Ihor Hordiichuk <igor_ck@outlook.com>\n"
 "Language-Team: Ukrainian <https://l10n.elementary.io/projects/desktop/"
@@ -21,70 +21,64 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 
 #: data/wallpapers.metainfo.xml.in:10
-msgid "elementary Wallpapers"
+#, fuzzy
+msgid "Oculus Wallpapers"
 msgstr "Тло elementary"
 
 #: data/wallpapers.metainfo.xml.in:11
-msgid "Curated wallpapers for elementary OS"
+#, fuzzy
+msgid "Curated wallpapers for Oculus Desktop"
 msgstr "Зображення для тла від elementary OS"
 
-#: data/wallpapers.metainfo.xml.in:21
-msgid "elementary, Inc."
-msgstr "elementary, Inc."
-
-#: data/wallpapers.metainfo.xml.in:30
-msgid ""
-"Add “A Large Body of Water Surrounded By Mountains” by Peter Thomas and make "
-"it the new default"
+#: data/wallpapers.metainfo.xml.in:13
+msgid "Based on upstream work by elementary, Inc."
 msgstr ""
-"Додано «Велика водойма, оточена горами» від Peter Thomas і встановлено типово"
 
-#: data/wallpapers.metainfo.xml.in:31
-msgid "Add “A Trail of Footprints In The Sand” by David Emrich"
-msgstr "Додано «Сліди на піску» від David Emrich"
+#~ msgid "elementary, Inc."
+#~ msgstr "elementary, Inc."
 
-#: data/wallpapers.metainfo.xml.in:32
-msgid "Remove “Orange Tulip” by Leigh Kendell"
-msgstr "Вилучено «Помаранчевий тюльпан» від Leigh Kendell"
+#~ msgid ""
+#~ "Add “A Large Body of Water Surrounded By Mountains” by Peter Thomas and "
+#~ "make it the new default"
+#~ msgstr ""
+#~ "Додано «Велика водойма, оточена горами» від Peter Thomas і встановлено "
+#~ "типово"
 
-#: data/wallpapers.metainfo.xml.in:33
-msgid "Remove “Bird Flying by The Mountain” by Julia Craice"
-msgstr "Вилучено «Птах, що пролітає повз гору» від Julia Craice"
+#~ msgid "Add “A Trail of Footprints In The Sand” by David Emrich"
+#~ msgstr "Додано «Сліди на піску» від David Emrich"
 
-#: data/wallpapers.metainfo.xml.in:34
-msgid "Build a special wallpaper for Early Access"
-msgstr "Створено спеціальні шпалери для Раннього доступу"
+#~ msgid "Remove “Orange Tulip” by Leigh Kendell"
+#~ msgstr "Вилучено «Помаранчевий тюльпан» від Leigh Kendell"
 
-#: data/wallpapers.metainfo.xml.in:42
-msgid "Add \"Photo of Valley\" by Aniket Deole"
-msgstr "Додано «Світлина долини» від Aniket Deole"
+#~ msgid "Remove “Bird Flying by The Mountain” by Julia Craice"
+#~ msgstr "Вилучено «Птах, що пролітає повз гору» від Julia Craice"
 
-#: data/wallpapers.metainfo.xml.in:43
-msgid "Remove Jonas Nilsson Lee"
-msgstr "Вилучено Jonas Nilsson Lee"
+#~ msgid "Build a special wallpaper for Early Access"
+#~ msgstr "Створено спеціальні шпалери для Раннього доступу"
 
-#: data/wallpapers.metainfo.xml.in:51
-msgid "Make Odin Dark the default"
-msgstr "Odin Dark став типовим"
+#~ msgid "Add \"Photo of Valley\" by Aniket Deole"
+#~ msgstr "Додано «Світлина долини» від Aniket Deole"
 
-#: data/wallpapers.metainfo.xml.in:59
-msgid "Add day and night custom Odin wallpapers by Freehive"
-msgstr "Додано користувацькі шпалери Odin від Freehive для дня та ночі"
+#~ msgid "Remove Jonas Nilsson Lee"
+#~ msgstr "Вилучено Jonas Nilsson Lee"
 
-#: data/wallpapers.metainfo.xml.in:60
-msgid ""
-"Add Snow-capped Mountain, Martin Adams, Tj Holowaychuk, and Vikor Forgacs"
-msgstr ""
-"Додано Snow-capped Mountain, Martin Adams, Tj Holowaychuk та Vikor Forgacs"
+#~ msgid "Make Odin Dark the default"
+#~ msgstr "Odin Dark став типовим"
 
-#: data/wallpapers.metainfo.xml.in:61
-msgid ""
-"Remove Carmine de Fazio, Luca Bravo, Pablo Garcia Saldana, Rob Bye, and Ryan "
-"Schroeder"
-msgstr ""
-"Вилучено Carmine de Fazio, Luca Bravo, Pablo Garcia Saldana, Rob Bye та Ryan "
-"Schroeder"
+#~ msgid "Add day and night custom Odin wallpapers by Freehive"
+#~ msgstr "Додано користувацькі шпалери Odin від Freehive для дня та ночі"
 
-#: data/wallpapers.metainfo.xml.in:69
-msgid "Change default to Sunset by the Pier"
-msgstr "Змінено типове тло на «Захід сонця біля пристані»"
+#~ msgid ""
+#~ "Add Snow-capped Mountain, Martin Adams, Tj Holowaychuk, and Vikor Forgacs"
+#~ msgstr ""
+#~ "Додано Snow-capped Mountain, Martin Adams, Tj Holowaychuk та Vikor Forgacs"
+
+#~ msgid ""
+#~ "Remove Carmine de Fazio, Luca Bravo, Pablo Garcia Saldana, Rob Bye, and "
+#~ "Ryan Schroeder"
+#~ msgstr ""
+#~ "Вилучено Carmine de Fazio, Luca Bravo, Pablo Garcia Saldana, Rob Bye та "
+#~ "Ryan Schroeder"
+
+#~ msgid "Change default to Sunset by the Pier"
+#~ msgstr "Змінено типове тло на «Захід сонця біля пристані»"

@@ -7,21 +7,21 @@
   <project_license>GPL-3.0+</project_license>
 
   <icon type="stock">preferences-desktop-wallpaper</icon>
-  <name>elementary Wallpapers</name>
-  <summary>Curated wallpapers for elementary OS</summary>
+  <name>Oculus Wallpapers</name>
+  <summary>Curated wallpapers for Oculus Desktop</summary>
+  <description>
+    <p>Based on upstream work by elementary, Inc.</p>
+  </description>
 
   <content_rating type="oars-1.1" />
 
-  <url type="homepage">https://elementary.io/</url>
-  <url type="bugtracker">https://github.com/elementary/wallpapers/issues</url>
-  <url type="donation">https://elementary.io/get-involved#funding</url>
-  <url type="translate">https://l10n.elementary.io/engage/desktop/</url>
+  <url type="homepage">https://oculusdesktop.com/</url>
+  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
 
-  <developer id="org.elementaryos">
-    <name>elementary, Inc.</name>
+  <developer id="com.oculusdesktop">
+    <name>Oculus Desktop Project</name>
   </developer>
-  <project_group>elementary</project_group>
-  <update_contact>contact_at_elementary.io</update_contact>
+  <project_group>Oculus Desktop</project_group>
 
   <releases>
     <release version="8.0.0" date="2024-07-22" urgency="medium">
