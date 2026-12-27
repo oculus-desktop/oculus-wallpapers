@@ -187,14 +187,15 @@ def wordmark():
     options.set_hint_metrics(cairo.HINT_METRICS_OFF)
     ctx.set_font_options(options)
     ctx.scale(S, S)
-    # A 16:10 screen zooms the picture and loses 80 units at each side, so it ends well inside that
+    # A 16:10 screen zooms the picture and loses 80 units at each side, so it ends well inside that.
+    # It sits clear of the dock, which covers the bottom 70 units or so
     ctx.save()
-    ctx.translate(1145, 830)
+    ctx.translate(1145, 774)
     ctx.scale(0.165, 0.165)
     mark(ctx)
     ctx.restore()
-    end = word(ctx, 1195, 844, "oculus", Pango.Weight.BOLD, "#F5F5F7", spacing=-0.8)
-    word(ctx, end + 11, 844, "desktop", Pango.Weight.LIGHT, "#9AA0AA")
+    end = word(ctx, 1195, 788, "oculus", Pango.Weight.BOLD, "#F5F5F7", spacing=-0.8)
+    word(ctx, end + 11, 788, "desktop", Pango.Weight.LIGHT, "#9AA0AA")
     return to_image(surface)
 
 
@@ -415,7 +416,7 @@ def tokyo(style):
     ctx.set_source(haze)
     ctx.fill()
     # A quiet patch of skyline for the wordmark
-    rect(1100, 800, 500, 100, p["near"], 0.82)
+    rect(1100, 744, 500, 156, p["near"], 0.82)
 
     return to_image(surface).convert("RGB")
 
