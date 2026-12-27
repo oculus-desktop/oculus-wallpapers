@@ -420,7 +420,7 @@ def tokyo(style):
     return to_image(surface).convert("RGB")
 
 
-TOKYO_SHADOW = {"day": (28, 2.2, 1.8, 0.85), "night": (18, 0.8, 0.6, 0.45)}
+TOKYO_SHADOW = {"day": (24, 1.7, 1.4, 0.72), "night": (18, 0.8, 0.6, 0.45)}
 
 
 def save(picture, path, artist):
