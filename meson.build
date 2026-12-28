@@ -4,7 +4,6 @@ project(
 )
 
 i18n = import('i18n')
-symlink = meson.current_source_dir() / 'meson' / 'symlink.py'
 default_wallpaper = 'A Large Body of Water Surrounded By Mountains.jpg'
 
 if get_option('early_access')
@@ -23,12 +22,6 @@ endif
 install_subdir(
     'backgrounds',
     install_dir: get_option('datadir')
-)
-
-meson.add_install_script(
-    symlink,
-    '--src', get_option('datadir') / 'backgrounds' / default_wallpaper,
-    '--dest', get_option('datadir') / 'backgrounds' / 'elementaryos-default'
 )
 
 subdir('data')
